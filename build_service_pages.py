@@ -2,7 +2,7 @@
 from pathlib import Path
 import re
 
-from site_chrome import refs_nav_item, nav_login
+from site_chrome import refs_nav_item, nav_book
 
 ROOT = Path(__file__).parent
 
@@ -388,7 +388,7 @@ def build_nav_html(lang: str, service_key: str) -> str:
         <span class="nav-lang-sep">/</span>
         {lang_link('it')}
       </div>
-      {nav_login(lang)}
+      {nav_book(lang)}
     </div>
   </nav>"""
 

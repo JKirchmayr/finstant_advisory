@@ -327,6 +327,7 @@ nav:not(.is-scrolled) .nav-login:hover {
   background: #f9f8f5 !important;
 }
 /* Light nav pages + scrolled landing: black button */
+body.page-home .nav-login,
 body.page-about .nav-login,
 body.page-contact .nav-login,
 body.page-legal .nav-login,
@@ -338,6 +339,7 @@ nav.is-scrolled .nav-login {
   background: #0d0d0b !important;
   border: none;
 }
+body.page-home .nav-login:hover,
 body.page-about .nav-login:hover,
 body.page-contact .nav-login:hover,
 body.page-legal .nav-login:hover,
@@ -345,6 +347,30 @@ body.page-service .nav-login:hover,
 body.page-audience .nav-login:hover,
 body.page-refs .nav-login:hover,
 nav.is-scrolled .nav-login:hover {
+  opacity: 0.72;
+  color: #f9f8f5 !important;
+  background: #0d0d0b !important;
+}
+
+/* Top-right booking CTA — always black square button */
+.nav-book {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  color: #f9f8f5 !important;
+  background: #0d0d0b !important;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 1px;
+  white-space: nowrap;
+  transition: opacity 0.2s;
+}
+.nav-book:hover {
   opacity: 0.72;
   color: #f9f8f5 !important;
   background: #0d0d0b !important;
@@ -364,6 +390,7 @@ nav.is-scrolled .nav-login:hover {
 }
 nav:not(.is-scrolled) .nav-menu-btn { color: var(--white, #f9f8f5); }
 nav.is-scrolled .nav-menu-btn,
+body.page-home .nav-menu-btn,
 body.page-about .nav-menu-btn,
 body.page-contact .nav-menu-btn,
 body.page-legal .nav-menu-btn,
@@ -375,6 +402,7 @@ body.page-audience .nav-menu-btn {
 @media (max-width: 800px) {
   .nav-menu-btn { display: flex; }
   .nav-login { padding: 7px 14px; font-size: 11px; }
+  .nav-book { padding: 7px 12px; font-size: 11px; }
   nav .nav-links {
     display: none;
     flex-direction: column;

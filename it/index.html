@@ -255,97 +255,202 @@
       color: rgba(249, 248, 245, 0.35);
     }
 
-    /* HERO */
+    /* Light homepage: nav always light */
+    body.page-home { padding-top: var(--nav-height); }
+    body.page-home nav,
+    body.page-home nav.is-blurred:not(.is-scrolled) {
+      background: rgba(249, 248, 245, 0.96) !important;
+      border-bottom-color: var(--border);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    body.page-home nav .logo img { filter: none; }
+    body.page-home .nav-links a,
+    body.page-home .nav-lang-link { color: var(--gray-text); }
+    body.page-home .nav-links a:hover,
+    body.page-home .nav-lang-link:hover,
+    body.page-home .nav-lang-link.is-active { color: var(--black); }
+    body.page-home .nav-lang-sep { color: var(--gray-mid); }
+
+    /* HERO — split light start */
     .hero {
-      padding: calc(6rem + var(--nav-height)) 3.5rem 3rem;
+      padding: 0;
       border-bottom: 0.5px solid var(--border);
       position: relative;
       overflow: hidden;
-      background: url('/henrique-ferreira-6p-I-X-sPUY-unsplash.jpg') 62% 36% / cover no-repeat;
-      min-height: 100vh;
-      min-height: 100dvh;
+      background: var(--white);
+      min-height: 0;
       box-sizing: border-box;
       display: flex;
       flex-direction: column;
-      justify-content: center;
     }
 
-    .hero::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(
-        100deg,
-        rgba(8, 8, 7, 0.97) 0%,
-        rgba(8, 8, 7, 0.93) 28%,
-        rgba(8, 8, 7, 0.72) 58%,
-        rgba(8, 8, 7, 0.42) 100%
-      );
-      z-index: 0;
+    .hero-skyline {
+      width: 100%;
+      margin: 0;
+      overflow: hidden;
+      background: transparent;
+      max-height: min(44vh, 420px);
+      flex: 0 0 auto;
+      border: none;
+    }
+    .hero-skyline img {
+      display: block;
+      width: 100%;
+      height: min(44vh, 420px);
+      object-fit: cover;
+      object-position: center 48%;
+      filter: grayscale(1) contrast(1.08);
+      transform: none;
     }
 
-    .hero::after {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(to top, rgba(8, 8, 7, 0.4) 0%, transparent 48%);
-      z-index: 0;
-      pointer-events: none;
+    .hero-copy {
+      width: 100%;
+      max-width: none;
+      box-sizing: border-box;
+      padding: 3rem 3.5rem 3.25rem;
+      align-self: stretch;
     }
 
-    .hero > *:not(nav) { position: relative; z-index: 1; }
-
-    .hero .label { color: rgba(249, 248, 245, 0.65); }
-    .hero .hero-title { color: var(--white); }
-    .hero .hero-sub { color: rgba(249, 248, 245, 0.92); }
-    .hero .btn-primary {
-      background: var(--white);
-      color: var(--black);
-      padding: 16px 36px;
-      font-size: 13px;
-      font-weight: 500;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      box-shadow: 0 10px 32px rgba(0, 0, 0, 0.4);
-    }
-    .hero .btn-primary:hover { opacity: 0.92; }
     .label {
       font-size: 10px;
       letter-spacing: 0.22em;
       text-transform: uppercase;
       color: var(--gray-text);
-     margin-bottom: 2rem;
+      margin-bottom: 2rem;
     }
 
     .hero-title {
       font-family: var(--serif);
-      font-size: clamp(40px, 5.5vw, 64px);
+      font-size: clamp(40px, 5.2vw, 60px);
       font-weight: 300;
-      line-height: 1.1;
-     margin-bottom: 2rem;
-      max-width: 680px;
+      line-height: 1.08;
+      margin-bottom: 1.5rem;
+      color: var(--black);
+      max-width: none;
+      width: 100%;
     }
 
     .hero-title em { font-style: italic; }
 
     .hero-sub {
-      font-size: 18px;
+      font-size: 17px;
       color: var(--gray-text);
-      max-width: 620px;
-      line-height: 1.5;
-     margin-bottom: 3rem;
+      max-width: none;
+      width: 100%;
+      line-height: 1.65;
+      margin-bottom: 2.5rem;
       font-weight: 300;
     }
 
-    .hero-sub span {
-      display: block;
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.85rem 1rem; align-items: center; }
+
+    .hero .btn-primary {
+      background: var(--black);
+      color: var(--white);
+      padding: 14px 28px;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: none;
+      box-shadow: none;
+    }
+    .hero .btn-primary:hover { opacity: 0.72; }
+    .hero .btn-outline {
+      background: transparent;
+      color: var(--black);
+      border: 0.5px solid var(--black);
+      padding: 14px 28px;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: none;
+      border-radius: 1px;
+      text-decoration: none;
+      font-family: var(--sans);
+      display: inline-block;
+      transition: background 0.2s, color 0.2s;
+    }
+    .hero .btn-outline:hover {
+      background: var(--black);
+      color: var(--white);
     }
 
-    .hero-sub span + span {
-     margin-top: 0.85em;
-    }
 
-    .hero-actions { display: flex; gap: 2rem; align-items: center; }
+    /* WAS WIR TUN */
+    .home-do {
+      padding: 4rem 3.5rem 5rem;
+      border-bottom: 0.5px solid var(--border);
+      background: var(--white);
+    }
+    .home-do-intro {
+      max-width: 46rem;
+      margin-bottom: 3.5rem;
+    }
+    .home-do-label {
+      font-size: 10px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gray-text);
+      margin-bottom: 1.25rem;
+    }
+    .home-do-title {
+      font-family: var(--serif);
+      font-size: clamp(32px, 4vw, 44px);
+      font-weight: 300;
+      line-height: 1.15;
+      margin-bottom: 1.25rem;
+    }
+    .home-do-body {
+      font-size: 16px;
+      font-weight: 300;
+      color: var(--gray-text);
+      line-height: 1.7;
+      max-width: 42rem;
+    }
+    .home-do-cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0;
+      border-top: 0.5px solid var(--border);
+    }
+    .home-do-card {
+      padding: 2.25rem 2rem 2.25rem 0;
+      border-right: 0.5px solid var(--border);
+    }
+    .home-do-card:first-child { padding-left: 0; }
+    .home-do-card:not(:first-child) { padding-left: 2rem; }
+    .home-do-card:last-child { border-right: none; padding-right: 0; }
+    .home-do-card-label {
+      font-size: 10px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gray-text);
+      margin-bottom: 1rem;
+    }
+    .home-do-card-title {
+      font-family: var(--serif);
+      font-size: 28px;
+      font-weight: 400;
+      margin-bottom: 1rem;
+      line-height: 1.2;
+    }
+    .home-do-card-body {
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--gray-text);
+      line-height: 1.7;
+      margin-bottom: 1.5rem;
+    }
+    .home-do-card-link {
+      font-size: 13px;
+      font-weight: 400;
+      color: var(--black);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      text-decoration-thickness: 0.5px;
+    }
+    .home-do-card-link:hover { opacity: 0.6; }
 
     .btn-primary {
       background: var(--black);
@@ -1473,11 +1578,25 @@
       .nav-cta { padding: 8px 16px; font-size: 11px; }
       :root { --nav-height: 4.25rem; }
       .hero {
-        padding: calc(4rem + var(--nav-height)) 1.75rem 2.5rem;
-        min-height: 100vh;
-        min-height: 100dvh;
-        background-position: 58% 38%;
+        min-height: 0;
       }
+      .hero-skyline,
+      .hero-skyline img {
+        max-height: 34vh;
+        height: 34vh;
+      }
+      .hero-copy {
+        padding: 2.25rem 1.75rem 2.5rem;
+      }
+      .home-do { padding: 3rem 1.75rem 3.25rem; }
+      .home-do-cards { grid-template-columns: 1fr; }
+      .home-do-card,
+      .home-do-card:not(:first-child) {
+        padding: 1.75rem 0;
+        border-right: none;
+        border-bottom: 0.5px solid var(--border);
+      }
+      .home-do-card:last-child { border-bottom: none; }
       .section { padding: 3.5rem 1.75rem; }
       .services-grid, .services-grid--split { grid-template-columns: 1fr; }
       .service {
@@ -1516,15 +1635,12 @@
     }
 
   </style>
-  <link rel="stylesheet" href="/site-footer.css?v=4" />
+  <link rel="stylesheet" href="/site-footer.css?v=6" />
 </head>
-<body>
+<body class="page-home">
 
-
-  <!-- HERO -->
-  <section class="hero">
-    <nav>
-      <a href="/it/" class="logo"><img src="/image.png" alt="Finstant Advisory" width="160" height="40" decoding="async" /></a>
+  <nav>
+    <a href="/it/" class="logo"><img src="/image.png" alt="Finstant Advisory" width="160" height="40" decoding="async" /></a>
     <ul class="nav-links">
       <li><a href="/it/per-investitori/">Per investitori</a></li>
       <li><a href="/it/per-imprenditori/">Per imprenditori</a></li>
@@ -1539,84 +1655,52 @@
         <span class="nav-lang-sep">/</span>
         <a href="/it/" class="nav-lang-link is-active" hreflang="it" lang="it" aria-current="true">IT</a>
       </div>
-      <a class="nav-login" href="https://dev.finstant.ai/" target="_blank" rel="noopener noreferrer">Accedi</a>
+      <a class="nav-book" href="https://outlook.office.com/book/FinstantIntro1@finstantadvisory.com/" target="_blank" rel="noopener noreferrer">Fissa un appuntamento</a>
     </div>
-    </nav>
-    <h1 class="hero-title reveal reveal-delay-1">M&amp;A Advisory</h1>
-    <p class="hero-sub reveal reveal-delay-2">Vi supportiamo in acquisizioni e cessioni d’azienda.</p>
-    <div class="hero-actions reveal reveal-delay-3">
-      <a href="https://outlook.office.com/book/FinstantIntro1@finstantadvisory.com/" class="btn-primary" target="_blank" rel="noopener noreferrer">Fissa un appuntamento</a>
-    </div>
-  </section>
+  </nav>
 
-  <!-- COSA CI DISTINGUE -->
-  <section class="apart" id="perche-noi">
-    <div class="apart-label reveal">Perché noi?</div>
-    <h2 class="apart-title reveal">Cosa ci distingue</h2>
-    <div class="apart-grid">
-      <div class="apart-item reveal">
-        <div class="apart-num">01</div>
-        <div class="apart-item-title">Radicati nel mid-market</div>
-        <p class="apart-item-body">Collaborazione di lungo corso con imprenditori e investitori nel mid-market europeo.</p>
-      </div>
-      <div class="apart-item reveal reveal-delay-1">
-        <div class="apart-num">02</div>
-        <div class="apart-item-title">Prospettiva dell’acquirente</div>
-        <p class="apart-item-body">Pensiamo da acquirenti — perché lo siamo stati. Questo affina posizionamento, timing e logica di transazione.</p>
-      </div>
-      <div class="apart-item reveal reveal-delay-2">
-        <div class="apart-num">03</div>
-        <div class="apart-item-title">Responsabilità personale</div>
-        <p class="apart-item-body">Un mandato, un interlocutore. Dal primo colloquio al closing.</p>
-      </div>
-      <div class="apart-item reveal reveal-delay-3">
-        <div class="apart-num">04</div>
-        <div class="apart-item-title">Approccio supportato dalla tecnologia</div>
-        <p class="apart-item-body">Giudizio personale, affinato da analisi basate su dati e tecnologia.</p>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-skyline reveal">
+      <img src="/zurich-skyline-bw.jpg?v=3" alt="Skyline di Zurigo" width="1280" height="720" decoding="async">
+    </div>
+    <div class="hero-copy">
+<h1 class="hero-title reveal">Advisory M&amp;A per il mid-market.</h1>
+      <p class="hero-sub reveal reveal-delay-1">Mettiamo in contatto le imprese con gli investitori giusti, in base a obiettivi, motivazioni e fase aziendale.</p>
+      <div class="hero-actions reveal reveal-delay-2">
+        <a href="/it/per-investitori/" class="btn-primary">Per investitori</a>
+        <a href="/it/per-imprenditori/" class="btn-outline">Per imprenditori</a>
       </div>
     </div>
   </section>
 
-  <!-- SERVIZI -->
-  <section class="offer" id="i-nostri-servizi">
-    <div class="offer-inner">
-      <div>
-        <div class="offer-label reveal">Servizi</div>
-        <h2 class="offer-title reveal">I nostri servizi</h2>
-        <p class="offer-body reveal">Accompagniamo investitori e imprenditori nelle transazioni decisive — dall’origination all’exit readiness.</p>
-      </div>
-      <ul class="offer-list">
-        <li class="offer-acc">
-          <button type="button" class="offer-item reveal" aria-expanded="false">
-            <span class="offer-item-title">Origination off-market</span>
-            <span class="offer-item-mark" aria-hidden="true"></span>
-          </button>
-          <div class="offer-panel" hidden>
-            <p>Costruiamo una pipeline proprietaria per gli investitori in mercati frammentati e contattiamo gli azionisti prima che l’azienda entri in un’asta.</p>
-            <a class="offer-more" href="/it/per-investitori/">Scopri di più</a>
-          </div>
-        </li>
-        <li class="offer-acc">
-          <button type="button" class="offer-item reveal" aria-expanded="false">
-            <span class="offer-item-title">Advisory M&amp;A nella vendita d’azienda</span>
-            <span class="offer-item-mark" aria-hidden="true"></span>
-          </button>
-          <div class="offer-panel" hidden>
-            <p>Accompagnamento discreto nella vendita: posizionamento, approccio ai compratori e negoziazione fino al closing, con l’obiettivo di massimizzare il valore.</p>
-            <a class="offer-more" href="/it/per-imprenditori/">Scopri di più</a>
-          </div>
-        </li>
-        <li class="offer-acc">
-          <button type="button" class="offer-item reveal" aria-expanded="false">
-            <span class="offer-item-title">Fractional CFO &amp; exit readiness</span>
-            <span class="offer-item-mark" aria-hidden="true"></span>
-          </button>
-          <div class="offer-panel" hidden>
-            <p>Prepariamo numeri, processi ed equity story affinché l’azienda sia pronta alla transazione — prima che inizi un processo.</p>
-            <a class="offer-more" href="/it/per-imprenditori/">Scopri di più</a>
-          </div>
-        </li>
-      </ul>
+
+  <!-- WHAT WE DO -->
+  <section class="home-do" id="unsere-leistungen">
+    <div class="home-do-intro">
+      <div class="home-do-label reveal">Cosa facciamo</div>
+      <h2 class="home-do-title reveal">Rendiamo possibili transazioni aziendali di successo.</h2>
+      <p class="home-do-body reveal">Parliamo ogni giorno con imprenditori e investitori e conosciamo motivazioni, obiettivi e aspettative di entrambe le parti. Così creiamo le basi per chiusure che funzionano per tutti.</p>
+    </div>
+    <div class="home-do-cards">
+      <article class="home-do-card reveal">
+        <div class="home-do-card-label">Per investitori</div>
+        <h3 class="home-do-card-title">Deal Sourcing</h3>
+        <p class="home-do-card-body">In linea con la vostra investment DNA individuiamo settori attraenti, generiamo opportunità off-market e gestiamo la pipeline. Voi vi concentrate su execution e closing.</p>
+        <a class="home-do-card-link" href="/it/per-investitori/">Di più su Deal Sourcing →</a>
+      </article>
+      <article class="home-do-card reveal reveal-delay-1">
+        <div class="home-do-card-label">Per imprenditori</div>
+        <h3 class="home-do-card-title">Deal Execution</h3>
+        <p class="home-do-card-body">Individuiamo acquirenti adatti e gestiamo un processo competitivo che rafforza la vostra posizione negoziale. Con la nostra esperienza di deal puntiamo al miglior risultato per voi.</p>
+        <a class="home-do-card-link" href="/it/per-imprenditori/">Di più su Deal Execution →</a>
+      </article>
+      <article class="home-do-card reveal reveal-delay-2">
+        <div class="home-do-card-label">Per imprenditori</div>
+        <h3 class="home-do-card-title">Exit-Readiness</h3>
+        <p class="home-do-card-body">Una buona preparazione decide il risultato. Impostiamo numeri, contratti e equity story così che gli acquirenti riconoscano subito il pieno valore.</p>
+        <a class="home-do-card-link" href="/it/per-imprenditori/">Di più su Exit-Readiness →</a>
+      </article>
     </div>
   </section>
 

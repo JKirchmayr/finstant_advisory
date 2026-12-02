@@ -5,7 +5,7 @@ import json
 import re
 from pathlib import Path
 
-from site_chrome import refs_nav_item, nav_login
+from site_chrome import refs_nav_item, nav_book
 
 ROOT = Path(__file__).parent
 COPY = json.loads((ROOT / "audience_copy.json").read_text(encoding="utf-8"))
@@ -171,7 +171,7 @@ def nav_html(lang: str, current: str) -> str:
         <span class="nav-lang-sep">/</span>
         {lang_link('it')}
       </div>
-      {nav_login(lang)}
+      {nav_book(lang)}
     </div>
     </nav>"""
 
