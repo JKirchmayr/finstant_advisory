@@ -390,7 +390,6 @@ nav.is-scrolled .nav-login:hover {
 }
 nav:not(.is-scrolled) .nav-menu-btn { color: var(--white, #f9f8f5); }
 nav.is-scrolled .nav-menu-btn,
-body.page-home .nav-menu-btn,
 body.page-about .nav-menu-btn,
 body.page-contact .nav-menu-btn,
 body.page-legal .nav-menu-btn,
@@ -398,6 +397,8 @@ body.page-service .nav-menu-btn,
 body.page-audience .nav-menu-btn {
   color: var(--black, #0d0d0b);
 }
+body.page-home nav:not(.is-scrolled) .nav-menu-btn { color: var(--white, #f9f8f5); }
+body.page-home nav.is-scrolled .nav-menu-btn { color: var(--black, #0d0d0b); }
 
 @media (max-width: 800px) {
   .nav-menu-btn { display: flex; }

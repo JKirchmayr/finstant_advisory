@@ -55,7 +55,7 @@ FOOTER_COPY = {
 }
 
 LINKEDIN = "https://www.linkedin.com/company/finstantadvisory"
-ASSETS = """  <link rel="stylesheet" href="/site-footer.css?v=6" />
+ASSETS = """  <link rel="stylesheet" href="/site-footer.css?v=7" />
 """
 SCRIPT = """  <script src="/cookie-consent.js" defer></script>
   <script src="/site-nav.js" defer></script>
