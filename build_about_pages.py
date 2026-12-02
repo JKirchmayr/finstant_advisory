@@ -21,8 +21,8 @@ LANGS = {
         "impressum_url": "/de/impressum/",
         "footer_label": "Impressum",
         "lang_hrefs": {"de": "/de/ueber-uns/", "en": "/en/about/", "it": "/it/chi-siamo/"},
-        "title": "Über uns — Finstant Advisory",
-        "description": "Über Finstant Advisory — Werte, Ansatz und Team. M&A-Beratung mit Private-Equity-Erfahrung, verwurzelt in Zürich.",
+        "title": "Über uns · Finstant Advisory",
+        "description": "Über Finstant Advisory, Werte, Ansatz und Team. M&A-Beratung mit Private-Equity-Erfahrung, verwurzelt in Zürich.",
         "canonical": "https://www.finstantadvisory.com/de/ueber-uns/",
         "nav": {
             "home": "Home",
@@ -37,15 +37,15 @@ LANGS = {
         "hero_intro": (
             "Finstant Advisory ist eine unabhängige M&A-Beratung für den europäischen Mittelstand. "
             "Wir verbinden über 12 Jahre Erfahrung in Private Equity und M&A mit einem tiefgreifenden "
-            "Netzwerk bei Europas führenden Finanzinvestoren — verwurzelt in Zürich, aktiv in DACH, Italien und Europa."
+            "Netzwerk bei Europas führenden Finanzinvestoren, verwurzelt in Zürich, aktiv in DACH, Italien und Europa."
         ),
         "values_label": "Unsere Werte",
         "values_title": "Was uns leitet",
         "values": [
-            ("Diskretion", "Vertraulichkeit ist keine Floskel — sie prägt jeden Schritt, vom ersten Gespräch bis zum Closing."),
+            ("Diskretion", "Vertraulichkeit ist keine Floskel, sie prägt jeden Schritt, vom ersten Gespräch bis zum Closing."),
             ("Unternehmernähe", "Klare Ansagen, kein Berater-Jargon. Wir sprechen auf Augenhöhe mit Gründern, Familien und Management."),
-            ("Investorenperspektive", "Wir denken wie Käufer — weil wir es waren. Wir wissen, was institutionelle Investoren suchen."),
-            ("Lokale Expertise", "Tiefe Marktkenntnis in der Schweiz, Italien und Europa — mit direkten Beziehungen zu Eigentümern und Investoren."),
+            ("Investorenperspektive", "Wir denken wie Käufer, weil wir es waren. Wir wissen, was institutionelle Investoren suchen."),
+            ("Lokale Expertise", "Tiefe Marktkenntnis in der Schweiz, Italien und Europa, mit direkten Beziehungen zu Eigentümern und Investoren."),
         ],
         "approach_label": "Unser Ansatz",
         "approach_title": "Wie wir arbeiten",
@@ -54,7 +54,7 @@ LANGS = {
             "Wir verstehen Ihre Bedürfnisse und entwickeln maßgeschneiderte und langfristig erfolgreiche Lösungen. Unsere Kommunikation ist dabei stets offen, klar und zielorientiert.",
             "Jedes Mandat wird von unseren erfahrenen Partnern geleitet, die über tiefgehende Branchenkenntnisse und starke Verbindungen zu Käufern verfügen. Wir managen alle Aspekte eines Deals und garantieren Exzellenz in der Ausführung und erfolgreiche Ergebnisse für unsere Kunden.",
             "Durch unser Netzwerk von Senior Advisors bringen wir umfassende operative Erfahrung in jedes Projekt ein. Mit umfangreichem strategischem Know-how erweitern sie unsere Beratungsleistungen, um branchenspezifische Lösungen zu erzielen und bestmögliche Ergebnisse zu ermöglichen.",
-            "Wir sehen uns nicht nur als Berater, sondern als Ihren Partner, der mit vollem Einsatz und Herzblut an Ihrer Seite steht — von Unternehmer zu Unternehmer.",
+            "Wir sehen uns nicht nur als Berater, sondern als Ihren Partner, der mit vollem Einsatz und Herzblut an Ihrer Seite steht, von Unternehmer zu Unternehmer.",
         ],
         "team_label": "Team",
         "team_title": "Unser Team",
@@ -82,7 +82,7 @@ LANGS = {
                 "bio": (
                     "Johannes Kirchmayr begann seine Karriere im Turnaround Private Equity, bevor er zu einem der "
                     "führenden institutionellen Asset Manager der Schweiz wechselte. Dort verantwortete er über mehrere "
-                    "Jahre Mid-Market-Transaktionen in der Schweiz und Europa und erlernte das Handwerk von Grund auf — "
+                    "Jahre Mid-Market-Transaktionen in der Schweiz und Europa und erlernte das Handwerk von Grund auf, "
                     "von der ersten Ansprache bis zum Closing. Die eigene unternehmerische Energie und der Wunsch nach "
                     "einem direkten, vertrauensvollen Austausch mit Unternehmern und Mandanten führten zur Gründung von "
                     "Finstant Advisory. Bei Finstant Advisory liegt sein Schwerpunkt auf dem DACH-Markt."
@@ -100,9 +100,9 @@ LANGS = {
                 "phone_href": "tel:+41797458896",
                 "linkedin": "https://www.linkedin.com/in/riccardocunego/",
                 "bio": (
-                    "Riccardo bringt über 6 Jahre Erfahrung in Private Equity und M&A mit — in der Private-Equity-Sparte "
+                    "Riccardo bringt über 6 Jahre Erfahrung in Private Equity und M&A mit, in der Private-Equity-Sparte "
                     "von Schroders Capital sowie in M&A bei BNP Paribas, Rabobank und Promethiem. Er war über den "
-                    "gesamten Deal-Lebenszyklus hinweg tätig — von Origination und Target-Screening bis zur Umsetzung — "
+                    "gesamten Deal-Lebenszyklus hinweg tätig, von Origination und Target-Screening bis zur Umsetzung, "
                     "und hat ein umfassendes Netzwerk bei Europas führenden Finanzinvestoren aufgebaut."
                 ),
             },
@@ -116,8 +116,8 @@ LANGS = {
         "impressum_url": "/en/impressum/",
         "footer_label": "Legal notice",
         "lang_hrefs": {"de": "/de/ueber-uns/", "en": "/en/about/", "it": "/it/chi-siamo/"},
-        "title": "About us — Finstant Advisory",
-        "description": "About Finstant Advisory — our values, approach, and team. M&A advisory rooted in Zurich with private equity experience.",
+        "title": "About us · Finstant Advisory",
+        "description": "About Finstant Advisory, our values, approach, and team. M&A advisory rooted in Zurich with private equity experience.",
         "canonical": "https://www.finstantadvisory.com/en/about/",
         "nav": {
             "home": "Home",
@@ -132,24 +132,24 @@ LANGS = {
         "hero_intro": (
             "Finstant Advisory is an independent M&A advisory firm focused on the European mid-market. "
             "We combine over 12 years of private equity and M&A experience with a deep network among "
-            "Europe's leading financial investors — based in Zurich, active across DACH, Italy, and Europe."
+            "Europe's leading financial investors, based in Zurich, active across DACH, Italy, and Europe."
         ),
         "values_label": "Our values",
         "values_title": "What guides us",
         "values": [
-            ("Discretion", "Confidentiality is not a slogan — it shapes every step, from the first conversation to closing."),
+            ("Discretion", "Confidentiality is not a slogan, it shapes every step, from the first conversation to closing."),
             ("Founder proximity", "Clear answers, no consultant jargon. We speak at eye level with founders, families, and management."),
-            ("Investor mindset", "We think like buyers — because we were buyers. We know what institutional investors look for."),
-            ("Local expertise", "Deep market knowledge across Switzerland, Italy, and Europe — with direct relationships to owners and investors."),
+            ("Investor mindset", "We think like buyers, because we were buyers. We know what institutional investors look for."),
+            ("Local expertise", "Deep market knowledge across Switzerland, Italy, and Europe, with direct relationships to owners and investors."),
         ],
         "approach_label": "Our approach",
         "approach_title": "How we work",
         "approach_paragraphs": [
-            "Drawing on years of experience as advisors and on the buy side, we understand both sides of the table from firsthand practice — and put that expertise to work directly for our clients. Our goal is to support you comprehensively at every stage of the process and create lasting value for your business.",
+            "Drawing on years of experience as advisors and on the buy side, we understand both sides of the table from firsthand practice, and put that expertise to work directly for our clients. Our goal is to support you comprehensively at every stage of the process and create lasting value for your business.",
             "We understand your needs and develop tailored solutions built for long-term success. Our communication is always open, clear, and focused on outcomes.",
             "Every mandate is led by our experienced partners, who bring deep sector knowledge and strong connections to buyers. We manage all aspects of a deal and are committed to excellence in execution and successful results for our clients.",
             "Through our network of senior advisors, we bring extensive operational experience into every project. With substantial strategic know-how, they extend our advisory capabilities to deliver sector-specific solutions and the best possible outcomes.",
-            "We see ourselves not only as advisors, but as your partner — committed with full dedication from entrepreneur to entrepreneur.",
+            "We see ourselves not only as advisors, but as your partner, committed with full dedication from entrepreneur to entrepreneur.",
         ],
         "team_label": "Team",
         "team_title": "Our team",
@@ -177,7 +177,7 @@ LANGS = {
                 "bio": (
                     "Johannes Kirchmayr began his career in turnaround private equity before joining one of "
                     "Switzerland's leading institutional asset managers. There he led mid-market transactions "
-                    "across Switzerland and Europe for several years and learned the craft end to end — from "
+                    "across Switzerland and Europe for several years and learned the craft end to end, from "
                     "first approach to closing. His entrepreneurial drive and desire for a direct, trusted "
                     "dialogue with founders and clients led him to found Finstant Advisory. At Finstant Advisory, "
                     "his focus is the DACH market."
@@ -195,9 +195,9 @@ LANGS = {
                 "phone_href": "tel:+41797458896",
                 "linkedin": "https://www.linkedin.com/in/riccardocunego/",
                 "bio": (
-                    "Riccardo brings over 6 years of private equity and M&A experience — at Schroders Capital's "
+                    "Riccardo brings over 6 years of private equity and M&A experience, at Schroders Capital's "
                     "private equity division and in M&A at BNP Paribas, Rabobank, and Promethiem. He has worked "
-                    "across the full deal lifecycle — from origination and target screening through execution — "
+                    "across the full deal lifecycle, from origination and target screening through execution, "
                     "and has built a broad network among Europe's leading financial investors."
                 ),
             },
@@ -211,8 +211,8 @@ LANGS = {
         "impressum_url": "/it/impressum/",
         "footer_label": "Note legali",
         "lang_hrefs": {"de": "/de/ueber-uns/", "en": "/en/about/", "it": "/it/chi-siamo/"},
-        "title": "Chi siamo — Finstant Advisory",
-        "description": "Chi siamo — valori, approccio e team di Finstant Advisory. Consulenza M&A con esperienza in private equity, con sede a Zurigo.",
+        "title": "Chi siamo · Finstant Advisory",
+        "description": "Chi siamo, valori, approccio e team di Finstant Advisory. Consulenza M&A con esperienza in private equity, con sede a Zurigo.",
         "canonical": "https://www.finstantadvisory.com/it/chi-siamo/",
         "nav": {
             "home": "Home",
@@ -227,15 +227,15 @@ LANGS = {
         "hero_intro": (
             "Finstant Advisory è una boutique di consulenza M&A indipendente per il mid-market europeo. "
             "Uniamo oltre 12 anni di esperienza in private equity e M&A a una rete consolidata tra i "
-            "principali investitori finanziari europei — con sede a Zurigo, attivi in DACH, Italia ed Europa."
+            "principali investitori finanziari europei, con sede a Zurigo, attivi in DACH, Italia ed Europa."
         ),
         "values_label": "I nostri valori",
         "values_title": "Cosa ci guida",
         "values": [
-            ("Discrezione", "La riservatezza non è uno slogan — guida ogni fase, dal primo colloquio al closing."),
+            ("Discrezione", "La riservatezza non è uno slogan, guida ogni fase, dal primo colloquio al closing."),
             ("Vicinanza agli imprenditori", "Risposte chiare, niente gergo da consulenza. Dialogo alla pari con imprenditori, famiglie e management."),
-            ("Mentalità da investitori", "Pensiamo come acquirenti — perché lo siamo stati. Sappiamo cosa cercano gli investitori istituzionali."),
-            ("Competenza locale", "Conoscenza profonda di Svizzera, Italia ed Europa — con relazioni dirette verso titolari e investitori."),
+            ("Mentalità da investitori", "Pensiamo come acquirenti, perché lo siamo stati. Sappiamo cosa cercano gli investitori istituzionali."),
+            ("Competenza locale", "Conoscenza profonda di Svizzera, Italia ed Europa, con relazioni dirette verso titolari e investitori."),
         ],
         "approach_label": "Il nostro approccio",
         "approach_title": "Come lavoriamo",
@@ -244,7 +244,7 @@ LANGS = {
             "Comprendiamo le vostre esigenze e sviluppiamo soluzioni su misura, orientate al successo nel lungo periodo. La nostra comunicazione è sempre aperta, chiara e focalizzata sugli obiettivi.",
             "Ogni mandato è guidato dai nostri partner esperti, con una conoscenza approfondita del settore e solide relazioni con gli acquirenti. Gestiamo tutti gli aspetti di un deal e garantiamo eccellenza nell'esecuzione e risultati di successo per i nostri clienti.",
             "Attraverso la nostra rete di senior advisor portiamo un'ampia esperienza operativa in ogni progetto. Con un forte know-how strategico, estendono le nostre capacità di consulenza per offrire soluzioni settoriali e i migliori risultati possibili.",
-            "Non ci vediamo solo come consulenti, ma come vostro partner — al vostro fianco con pieno impegno, da imprenditore a imprenditore.",
+            "Non ci vediamo solo come consulenti, ma come vostro partner, al vostro fianco con pieno impegno, da imprenditore a imprenditore.",
         ],
         "team_label": "Team",
         "team_title": "Il nostro team",
@@ -272,7 +272,7 @@ LANGS = {
                 "bio": (
                     "Johannes Kirchmayr ha iniziato nel turnaround private equity prima di entrare in uno dei "
                     "principali asset manager istituzionali della Svizzera. Per diversi anni ha guidato transazioni "
-                    "mid-market in Svizzera ed Europa e ha imparato il mestiere dall'inizio alla fine — dal primo "
+                    "mid-market in Svizzera ed Europa e ha imparato il mestiere dall'inizio alla fine, dal primo "
                     "contatto al closing. L'energia imprenditoriale e il desiderio di un dialogo diretto e fidato "
                     "con imprenditori e clienti lo hanno portato a fondare Finstant Advisory. Il suo focus è il mercato DACH."
                 ),
@@ -289,9 +289,9 @@ LANGS = {
                 "phone_href": "tel:+41797458896",
                 "linkedin": "https://www.linkedin.com/in/riccardocunego/",
                 "bio": (
-                    "Riccardo porta oltre 6 anni di esperienza in private equity e M&A — nella divisione private equity "
+                    "Riccardo porta oltre 6 anni di esperienza in private equity e M&A, nella divisione private equity "
                     "di Schroders Capital e in M&A presso BNP Paribas, Rabobank e Promethiem. Ha lavorato sull'intero "
-                    "ciclo del deal — dall'origination e screening fino all'esecuzione — costruendo una rete tra i "
+                    "ciclo del deal, dall'origination e screening fino all'esecuzione, costruendo una rete tra i "
                     "principali investitori finanziari europei."
                 ),
             },
@@ -527,13 +527,11 @@ EXTRA_CSS = """
       transform: none;
     }
 
-    .team-about-pick:hover .team-photo:not(.team-photo--riccardo),
-    .team-about-pick.is-selected .team-photo:not(.team-photo--riccardo) {
+    .team-about-pick:hover .team-photo:not(.team-photo--riccardo).team-about-pick.is-selected .team-photo:not(.team-photo--riccardo) {
       transform: scale(1.03);
     }
 
-    .team-about-pick:hover .team-photo--riccardo,
-    .team-about-pick.is-selected .team-photo--riccardo {
+    .team-about-pick:hover .team-photo--riccardo.team-about-pick.is-selected .team-photo--riccardo {
       transform: scale(1.03);
     }
 
@@ -762,8 +760,7 @@ EXTRA_CSS = """
         transform: none;
       }
       .about-hero-portraits { max-width: 420px; margin: 0 auto; }
-      .about-hero-copy .section-title,
-      .about-lead { text-align: center; }
+      .about-hero-copy .section-title.about-lead { text-align: center; }
       .about-lead { margin-left: auto; margin-right: auto; }
       .values-grid { grid-template-columns: 1fr; }
       .value-card { border-right: none; }
@@ -787,8 +784,7 @@ EXTRA_CSS = """
         grid-template-columns: repeat(2, minmax(0, 1fr));
         max-width: 520px;
       }
-      .team-about-picks:has(.team-about-pick:nth-child(2):last-child) .team-about-pick:nth-child(1),
-      .team-about-picks:has(.team-about-pick:nth-child(2):last-child) .team-about-pick:nth-child(2) {
+      .team-about-picks:has(.team-about-pick:nth-child(2):last-child) .team-about-pick:nth-child(1).team-about-picks:has(.team-about-pick:nth-child(2):last-child) .team-about-pick:nth-child(2) {
         grid-column: auto;
       }
     }

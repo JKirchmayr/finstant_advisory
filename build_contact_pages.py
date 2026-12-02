@@ -16,7 +16,7 @@ LANGS = {
         "dir": "en/contact",
         "home": "/en/",
         "contact_url": "/en/contact/",
-        "title": "Contact — Finstant Advisory",
+        "title": "Contact · Finstant Advisory",
         "description": "Get in touch with Finstant Advisory for a discreet introductory conversation about M&A advisory and buy-side origination.",
         "canonical": "https://www.finstantadvisory.com/en/contact/",
         "nav": {
@@ -35,7 +35,7 @@ LANGS = {
         "dir": "de/kontakt",
         "home": "/de/",
         "contact_url": "/de/kontakt/",
-        "title": "Kontakt — Finstant Advisory",
+        "title": "Kontakt · Finstant Advisory",
         "description": "Kontaktieren Sie Finstant Advisory für ein diskretes Erstgespräch zu M&A-Beratung und Buy-side Origination.",
         "canonical": "https://www.finstantadvisory.com/de/kontakt/",
         "nav": {
@@ -54,7 +54,7 @@ LANGS = {
         "dir": "it/contatto",
         "home": "/it/",
         "contact_url": "/it/contatto/",
-        "title": "Contatto — Finstant Advisory",
+        "title": "Contatto · Finstant Advisory",
         "description": "Contattate Finstant Advisory per un primo colloquio discreto su consulenza M&A e origination buy-side.",
         "canonical": "https://www.finstantadvisory.com/it/contatto/",
         "nav": {

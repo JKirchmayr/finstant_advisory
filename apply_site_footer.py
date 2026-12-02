@@ -11,7 +11,7 @@ ROOT = Path(__file__).parent
 PRIVACY = {
     "de": {
         "dir": "de/datenschutz",
-        "title": "Datenschutzerklärung — Finstant Advisory",
+        "title": "Datenschutzerklärung · Finstant Advisory",
         "desc": "Datenschutzerklärung von Finstant Advisory, Zürich.",
         "canonical": "https://www.finstantadvisory.com/de/datenschutz/",
         "hreflang": {
@@ -43,7 +43,7 @@ PRIVACY = {
     },
     "en": {
         "dir": "en/privacy",
-        "title": "Privacy policy — Finstant Advisory",
+        "title": "Privacy policy · Finstant Advisory",
         "desc": "Privacy policy of Finstant Advisory, Zurich.",
         "canonical": "https://www.finstantadvisory.com/en/privacy/",
         "hreflang": {
@@ -75,7 +75,7 @@ PRIVACY = {
     },
     "it": {
         "dir": "it/privacy",
-        "title": "Informativa sulla privacy — Finstant Advisory",
+        "title": "Informativa sulla privacy · Finstant Advisory",
         "desc": "Informativa sulla privacy di Finstant Advisory, Zurigo.",
         "canonical": "https://www.finstantadvisory.com/it/privacy/",
         "hreflang": {

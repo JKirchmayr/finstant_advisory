@@ -295,7 +295,7 @@ html {
   flex-shrink: 0;
 }
 
-/* Temporarily hidden — remove display:none to restore Login CTA */
+/* Temporarily hidden: remove display:none to restore Login CTA */
 .nav-login {
   display: none !important;
   align-items: center;
@@ -352,7 +352,7 @@ nav.is-scrolled .nav-login:hover {
   background: #0d0d0b !important;
 }
 
-/* Top-right booking CTA — always black square button */
+/* Top-right booking CTA: always black square button */
 .nav-book {
   display: inline-flex;
   align-items: center;

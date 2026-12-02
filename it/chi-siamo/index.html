@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chi siamo — Finstant Advisory</title>
-  <meta name="description" content="Chi siamo — valori, approccio e team di Finstant Advisory. Consulenza M&A con esperienza in private equity, con sede a Zurigo." />
+  <title>Chi siamo · Finstant Advisory</title>
+  <meta name="description" content="Chi siamo, valori, approccio e team di Finstant Advisory. Consulenza M&A con esperienza in private equity, con sede a Zurigo." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://www.finstantadvisory.com/it/chi-siamo/" />
   <link rel="alternate" hreflang="de" href="https://www.finstantadvisory.com/de/ueber-uns/" />
@@ -732,8 +732,7 @@
       font-family: inherit;
       text-align: left;
     }
-    .offer-item-mark::before,
-    .offer-item-mark::after {
+    .offer-item-mark::before.offer-item-mark::after {
       content: '';
       position: absolute;
       background: rgba(255, 255, 255, 0.9);
@@ -991,8 +990,7 @@
       margin-bottom: 0.5rem;
     }
 
-    .contact-field input,
-    .contact-field textarea {
+    .contact-field input.contact-field textarea {
       width: 100%;
       font-family: var(--sans);
       font-size: 14px;
@@ -1005,8 +1003,7 @@
       transition: border-color 0.2s;
     }
 
-    .contact-field input:focus,
-    .contact-field textarea:focus {
+    .contact-field input:focus.contact-field textarea:focus {
       outline: none;
       border-color: var(--black);
     }
@@ -1439,7 +1436,7 @@
         background-position: 58% 38%;
       }
       .section { padding: 3.5rem 1.75rem; }
-      .services-grid, .services-grid--split { grid-template-columns: 1fr; }
+      .services-grid.services-grid--split { grid-template-columns: 1fr; }
       .service {
         padding: 2rem 1.75rem;
       }
@@ -1471,7 +1468,7 @@
       .team-preview-card { min-height: 0; }
       .deal-cta { padding: 4.5rem 1.75rem 5rem; }
       .focus-top { grid-template-columns: 1fr; gap: 1.75rem; }
-      .focus-boxes, .focus-industries { grid-template-columns: 1fr 1fr; }
+      .focus-boxes.focus-industries { grid-template-columns: 1fr 1fr; }
       footer { flex-direction: column; gap: 0.75rem; text-align: center; padding: 1.5rem; }
     }
 
@@ -1735,13 +1732,11 @@
       transform: none;
     }
 
-    .team-about-pick:hover .team-photo:not(.team-photo--riccardo),
-    .team-about-pick.is-selected .team-photo:not(.team-photo--riccardo) {
+    .team-about-pick:hover .team-photo:not(.team-photo--riccardo).team-about-pick.is-selected .team-photo:not(.team-photo--riccardo) {
       transform: scale(1.03);
     }
 
-    .team-about-pick:hover .team-photo--riccardo,
-    .team-about-pick.is-selected .team-photo--riccardo {
+    .team-about-pick:hover .team-photo--riccardo.team-about-pick.is-selected .team-photo--riccardo {
       transform: scale(1.03);
     }
 
@@ -1970,8 +1965,7 @@
         transform: none;
       }
       .about-hero-portraits { max-width: 420px; margin: 0 auto; }
-      .about-hero-copy .section-title,
-      .about-lead { text-align: center; }
+      .about-hero-copy .section-title.about-lead { text-align: center; }
       .about-lead { margin-left: auto; margin-right: auto; }
       .values-grid { grid-template-columns: 1fr; }
       .value-card { border-right: none; }
@@ -1995,8 +1989,7 @@
         grid-template-columns: repeat(2, minmax(0, 1fr));
         max-width: 520px;
       }
-      .team-about-picks:has(.team-about-pick:nth-child(2):last-child) .team-about-pick:nth-child(1),
-      .team-about-picks:has(.team-about-pick:nth-child(2):last-child) .team-about-pick:nth-child(2) {
+      .team-about-picks:has(.team-about-pick:nth-child(2):last-child) .team-about-pick:nth-child(1).team-about-picks:has(.team-about-pick:nth-child(2):last-child) .team-about-pick:nth-child(2) {
         grid-column: auto;
       }
     }
@@ -2039,7 +2032,7 @@
     <div class="about-hero-grid">
       <div class="about-hero-copy">
         <h1 class="section-title reveal">Chi siamo</h1>
-        <p class="about-lead reveal">Finstant Advisory è una boutique di consulenza M&A indipendente per il mid-market europeo. Uniamo oltre 12 anni di esperienza in private equity e M&A a una rete consolidata tra i principali investitori finanziari europei — con sede a Zurigo, attivi in DACH, Italia ed Europa.</p>
+        <p class="about-lead reveal">Finstant Advisory è una boutique di consulenza M&A indipendente per il mid-market europeo. Uniamo oltre 12 anni di esperienza in private equity e M&A a una rete consolidata tra i principali investitori finanziari europei, con sede a Zurigo, attivi in DACH, Italia ed Europa.</p>
       </div>
       <div class="about-hero-portraits">
         <img src="/about-partners-cutout.png" alt="Johannes Kirchmayr e Riccardo Cunego" width="1200" height="900" decoding="async">
@@ -2052,7 +2045,7 @@
     <div class="values-grid">
       <div class="value-card reveal">
         <div class="value-card-title">Discrezione</div>
-        <p class="value-card-body">La riservatezza non è uno slogan — guida ogni fase, dal primo colloquio al closing.</p>
+        <p class="value-card-body">La riservatezza non è uno slogan, guida ogni fase, dal primo colloquio al closing.</p>
       </div>
       <div class="value-card reveal">
         <div class="value-card-title">Vicinanza agli imprenditori</div>
@@ -2060,11 +2053,11 @@
       </div>
       <div class="value-card reveal">
         <div class="value-card-title">Mentalità da investitori</div>
-        <p class="value-card-body">Pensiamo come acquirenti — perché lo siamo stati. Sappiamo cosa cercano gli investitori istituzionali.</p>
+        <p class="value-card-body">Pensiamo come acquirenti, perché lo siamo stati. Sappiamo cosa cercano gli investitori istituzionali.</p>
       </div>
       <div class="value-card reveal">
         <div class="value-card-title">Competenza locale</div>
-        <p class="value-card-body">Conoscenza profonda di Svizzera, Italia ed Europa — con relazioni dirette verso titolari e investitori.</p>
+        <p class="value-card-body">Conoscenza profonda di Svizzera, Italia ed Europa, con relazioni dirette verso titolari e investitori.</p>
       </div>
     </div>
   </section>
@@ -2076,7 +2069,7 @@
       <p class="reveal">Comprendiamo le vostre esigenze e sviluppiamo soluzioni su misura, orientate al successo nel lungo periodo. La nostra comunicazione è sempre aperta, chiara e focalizzata sugli obiettivi.</p>
       <p class="reveal">Ogni mandato è guidato dai nostri partner esperti, con una conoscenza approfondita del settore e solide relazioni con gli acquirenti. Gestiamo tutti gli aspetti di un deal e garantiamo eccellenza nell'esecuzione e risultati di successo per i nostri clienti.</p>
       <p class="reveal">Attraverso la nostra rete di senior advisor portiamo un'ampia esperienza operativa in ogni progetto. Con un forte know-how strategico, estendono le nostre capacità di consulenza per offrire soluzioni settoriali e i migliori risultati possibili.</p>
-      <p class="reveal">Non ci vediamo solo come consulenti, ma come vostro partner — al vostro fianco con pieno impegno, da imprenditore a imprenditore.</p>
+      <p class="reveal">Non ci vediamo solo come consulenti, ma come vostro partner, al vostro fianco con pieno impegno, da imprenditore a imprenditore.</p>
     </div>
   </section>
 
@@ -2115,7 +2108,7 @@
       <div class="team-about-detail-content">
         <h3 class="team-about-detail-name" id="about-detail-title-johannes">Johannes Kirchmayr, CFA</h3>
         <div class="team-about-detail-role">Fondatore & Partner</div>
-        <p class="team-about-detail-bio">Johannes Kirchmayr ha iniziato nel turnaround private equity prima di entrare in uno dei principali asset manager istituzionali della Svizzera. Per diversi anni ha guidato transazioni mid-market in Svizzera ed Europa e ha imparato il mestiere dall'inizio alla fine — dal primo contatto al closing. L'energia imprenditoriale e il desiderio di un dialogo diretto e fidato con imprenditori e clienti lo hanno portato a fondare Finstant Advisory. Il suo focus è il mercato DACH.</p>
+        <p class="team-about-detail-bio">Johannes Kirchmayr ha iniziato nel turnaround private equity prima di entrare in uno dei principali asset manager istituzionali della Svizzera. Per diversi anni ha guidato transazioni mid-market in Svizzera ed Europa e ha imparato il mestiere dall'inizio alla fine, dal primo contatto al closing. L'energia imprenditoriale e il desiderio di un dialogo diretto e fidato con imprenditori e clienti lo hanno portato a fondare Finstant Advisory. Il suo focus è il mercato DACH.</p>
         <div class="team-about-actions">
           <a href="tel:+41764970496" class="team-about-btn">Telefono</a>
           <a href="https://www.linkedin.com/in/johanneskirchmayr/" class="team-about-btn team-about-btn--ghost" target="_blank" rel="noopener noreferrer">LinkedIn</a>
@@ -2130,7 +2123,7 @@
       <div class="team-about-detail-content">
         <h3 class="team-about-detail-name" id="about-detail-title-riccardo">Riccardo Cunego</h3>
         <div class="team-about-detail-role">Fondatore & Partner</div>
-        <p class="team-about-detail-bio">Riccardo porta oltre 6 anni di esperienza in private equity e M&A — nella divisione private equity di Schroders Capital e in M&A presso BNP Paribas, Rabobank e Promethiem. Ha lavorato sull'intero ciclo del deal — dall'origination e screening fino all'esecuzione — costruendo una rete tra i principali investitori finanziari europei.</p>
+        <p class="team-about-detail-bio">Riccardo porta oltre 6 anni di esperienza in private equity e M&A, nella divisione private equity di Schroders Capital e in M&A presso BNP Paribas, Rabobank e Promethiem. Ha lavorato sull'intero ciclo del deal, dall'origination e screening fino all'esecuzione, costruendo una rete tra i principali investitori finanziari europei.</p>
         <div class="team-about-actions">
           <a href="tel:+41797458896" class="team-about-btn">Telefono</a>
           <a href="https://www.linkedin.com/in/riccardocunego/" class="team-about-btn team-about-btn--ghost" target="_blank" rel="noopener noreferrer">LinkedIn</a>

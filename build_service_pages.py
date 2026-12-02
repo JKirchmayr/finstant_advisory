@@ -25,7 +25,7 @@ NAV = {
         "cta": "Contact us",
         "back": "All services",
         "cta_section": "Ready to talk?",
-        "cta_body": "Discreet introductory conversations — no obligation.",
+        "cta_body": "Discreet introductory conversations, no obligation.",
         "cta_btn": "Get in touch",
     },
     "de": {
@@ -40,7 +40,7 @@ NAV = {
         "cta": "Kontakt",
         "back": "Alle Leistungen",
         "cta_section": "Bereit für ein Gespräch?",
-        "cta_body": "Diskrete Erstgespräche — unverbindlich.",
+        "cta_body": "Diskrete Erstgespräche, unverbindlich.",
         "cta_btn": "Kontakt aufnehmen",
     },
     "it": {
@@ -55,7 +55,7 @@ NAV = {
         "cta": "Contattaci",
         "back": "Tutti i servizi",
         "cta_section": "Pronti a parlarne?",
-        "cta_body": "Primi colloqui discreti — senza impegno.",
+        "cta_body": "Primi colloqui discreti, senza impegno.",
         "cta_btn": "Contattaci",
     },
 }
@@ -64,15 +64,15 @@ SERVICES = {
     "buy-side": {
         "slug": "buy-side-origination",
         "en": {
-            "title": "Buy-Side Origination — Finstant Advisory",
-            "description": "Proprietary off-market deal origination for private equity platforms — sector-driven sourcing across Switzerland, Italy, and Europe.",
+            "title": "Buy-Side Origination · Finstant Advisory",
+            "description": "Proprietary off-market deal origination for private equity platforms, sector-driven sourcing across Switzerland, Italy, and Europe.",
             "label": "Services",
             "heading": "Buy-Side Origination",
             "subtitle": "Proprietary deal flow for private equity platforms.",
             "intro": (
                 "We support private equity firms and their portfolio companies in building "
                 "buy-and-build strategies through systematic, off-market origination. Our approach "
-                "is sector-driven and relationship-led — every conversation begins long before a transaction."
+                "is sector-driven and relationship-led, every conversation begins long before a transaction."
             ),
             "steps": [
                 (
@@ -81,24 +81,24 @@ SERVICES = {
                 ),
                 (
                     "Target Engagement",
-                    "We engage owners directly — through our existing network and through proprietary outreach to new leads. Conversations are private, patient, and built on credibility. We don't run auctions; we build the relationships that lead to the right introduction at the right time.",
+                    "We engage owners directly, through our existing network and through proprietary outreach to new leads. Conversations are private, patient, and built on credibility. We don't run auctions; we build the relationships that lead to the right introduction at the right time.",
                 ),
                 (
                     "Deal Phase & Transaction Support",
-                    "Once a conversation matures, we facilitate the deal phase end-to-end — coordinating both sides, supporting due diligence, and managing the dynamics that move a transaction from intent to close.",
+                    "Once a conversation matures, we facilitate the deal phase end-to-end, coordinating both sides, supporting due diligence, and managing the dynamics that move a transaction from intent to close.",
                 ),
             ],
         },
         "de": {
-            "title": "Buy-Side Origination — Finstant Advisory",
-            "description": "Proprietäre Off-Market-Origination für Private-Equity-Plattformen — branchenorientiertes Sourcing in der Schweiz, Italien und Europa.",
+            "title": "Buy-Side Origination · Finstant Advisory",
+            "description": "Proprietäre Off-Market-Origination für Private-Equity-Plattformen, branchenorientiertes Sourcing in der Schweiz, Italien und Europa.",
             "label": "Leistungen",
             "heading": "Buy-Side Origination",
             "subtitle": "Proprietäre Deal-Pipeline für Private-Equity-Plattformen.",
             "intro": (
                 "Wir unterstützen Private-Equity-Gesellschaften und ihre Portfoliounternehmen beim Aufbau "
                 "von Buy-and-Build-Strategien durch systematische Off-Market-Origination. Unser Ansatz ist "
-                "branchenorientiert und beziehungsgeführt — jedes Gespräch beginnt lange vor einer Transaktion."
+                "branchenorientiert und beziehungsgeführt, jedes Gespräch beginnt lange vor einer Transaktion."
             ),
             "steps": [
                 (
@@ -107,24 +107,24 @@ SERVICES = {
                 ),
                 (
                     "Target-Ansprache",
-                    "Wir sprechen Inhaber direkt an — über unser bestehendes Netzwerk und durch proprietäre Ansprache neuer Leads. Gespräche sind vertraulich, geduldig und auf Glaubwürdigkeit aufgebaut. Wir führen keine Auktionen; wir bauen die Beziehungen, die zur richtigen Einführung zum richtigen Zeitpunkt führen.",
+                    "Wir sprechen Inhaber direkt an, über unser bestehendes Netzwerk und durch proprietäre Ansprache neuer Leads. Gespräche sind vertraulich, geduldig und auf Glaubwürdigkeit aufgebaut. Wir führen keine Auktionen; wir bauen die Beziehungen, die zur richtigen Einführung zum richtigen Zeitpunkt führen.",
                 ),
                 (
                     "Deal-Phase & Transaktionsbegleitung",
-                    "Sobald ein Gespräch reift, begleiten wir die Deal-Phase End-to-End — koordinieren beide Seiten, unterstützen die Due Diligence und steuern die Dynamiken, die eine Transaktion von der Absicht bis zum Abschluss voranbringen.",
+                    "Sobald ein Gespräch reift, begleiten wir die Deal-Phase End-to-End, koordinieren beide Seiten, unterstützen die Due Diligence und steuern die Dynamiken, die eine Transaktion von der Absicht bis zum Abschluss voranbringen.",
                 ),
             ],
         },
         "it": {
-            "title": "Origination Buy-Side — Finstant Advisory",
-            "description": "Origination off-market proprietaria per piattaforme di private equity — sourcing settoriale in Svizzera, Italia ed Europa.",
+            "title": "Origination Buy-Side · Finstant Advisory",
+            "description": "Origination off-market proprietaria per piattaforme di private equity, sourcing settoriale in Svizzera, Italia ed Europa.",
             "label": "Servizi",
             "heading": "Origination Buy-Side",
             "subtitle": "Flusso di deal proprietario per piattaforme di private equity.",
             "intro": (
                 "Supportiamo società di private equity e le loro portfolio company nella costruzione di "
                 "strategie buy-and-build attraverso origination sistematica off-market. Il nostro approccio "
-                "è guidato dal settore e dalle relazioni — ogni conversazione inizia molto prima di una transazione."
+                "è guidato dal settore e dalle relazioni, ogni conversazione inizia molto prima di una transazione."
             ),
             "steps": [
                 (
@@ -133,11 +133,11 @@ SERVICES = {
                 ),
                 (
                     "Coinvolgimento dei target",
-                    "Contattiamo i titolari direttamente — attraverso la nostra rete esistente e con outreach proprietario verso nuovi lead. Le conversazioni sono riservate, pazienti e basate sulla credibilità. Non gestiamo aste; costruiamo le relazioni che portano alla giusta introduzione al momento giusto.",
+                    "Contattiamo i titolari direttamente, attraverso la nostra rete esistente e con outreach proprietario verso nuovi lead. Le conversazioni sono riservate, pazienti e basate sulla credibilità. Non gestiamo aste; costruiamo le relazioni che portano alla giusta introduzione al momento giusto.",
                 ),
                 (
                     "Fase deal e supporto alla transazione",
-                    "Quando una conversazione matura, facilitiamo la fase deal end-to-end — coordinando entrambe le parti, supportando la due diligence e gestendo le dinamiche che portano una transazione dall'intenzione alla chiusura.",
+                    "Quando una conversazione matura, facilitiamo la fase deal end-to-end, coordinando entrambe le parti, supportando la due diligence e gestendo le dinamiche che portano una transazione dall'intenzione alla chiusura.",
                 ),
             ],
         },
@@ -145,24 +145,24 @@ SERVICES = {
     "sell-side": {
         "slug": "sell-side-advisory",
         "en": {
-            "title": "Sell-Side Advisory — Finstant Advisory",
-            "description": "Discreet sell-side M&A advisory for founders and family-owned businesses — from strategic assessment through closing.",
+            "title": "Sell-Side Advisory · Finstant Advisory",
+            "description": "Discreet sell-side M&A advisory for founders and family-owned businesses, from strategic assessment through closing.",
             "label": "Services",
             "heading": "Sell-Side Advisory",
             "subtitle": "When founders are ready for what comes next.",
             "intro": (
-                "Selling a business — or bringing in a strategic partner — is one of the most important "
+                "Selling a business, or bringing in a strategic partner, is one of the most important "
                 "decisions an owner will ever make. We work privately with entrepreneurs and family-owned "
                 "companies to ensure the right partner is found, the right process is run, and the right outcome is achieved."
             ),
             "steps": [
                 (
                     "Strategic Assessment",
-                    "We start by understanding you: your business, your timeline, your motivations, and what \"the next chapter\" really looks like for you and your family. From there, we evaluate the options on the table — full sale, partial sale, capital raise, recapitalization — and recommend the path that best serves your goals.",
+                    "We start by understanding you: your business, your timeline, your motivations, and what \"the next chapter\" really looks like for you and your family. From there, we evaluate the options on the table, full sale, partial sale, capital raise, recapitalization, and recommend the path that best serves your goals.",
                 ),
                 (
                     "Buyer Universe Mapping",
-                    "We build a curated map of the most suitable acquirers — strategic, financial, and hybrid — and prioritize the ones most aligned with your vision for the business. Quality of fit always comes before quantity of names.",
+                    "We build a curated map of the most suitable acquirers, strategic, financial, and hybrid, and prioritize the ones most aligned with your vision for the business. Quality of fit always comes before quantity of names.",
                 ),
                 (
                     "Materials Preparation",
@@ -170,18 +170,18 @@ SERVICES = {
                 ),
                 (
                     "Due Diligence & Negotiation",
-                    "We stand alongside you through the most intense phase of the process — managing the data room, coordinating buyer Q&A, leading negotiations, and protecting your interests through to signing and closing.",
+                    "We stand alongside you through the most intense phase of the process, managing the data room, coordinating buyer Q&A, leading negotiations, and protecting your interests through to signing and closing.",
                 ),
             ],
         },
         "de": {
-            "title": "Sell-Side Advisory — Finstant Advisory",
-            "description": "Diskrete Sell-Side-M&A-Beratung für Gründer und Familienunternehmen — von der strategischen Bestandsaufnahme bis zum Closing.",
+            "title": "Sell-Side Advisory · Finstant Advisory",
+            "description": "Diskrete Sell-Side-M&A-Beratung für Gründer und Familienunternehmen, von der strategischen Bestandsaufnahme bis zum Closing.",
             "label": "Leistungen",
             "heading": "Sell-Side Advisory",
             "subtitle": "Wenn Gründer bereit sind für das Nächste.",
             "intro": (
-                "Der Verkauf eines Unternehmens — oder die Aufnahme eines strategischen Partners — gehört zu den "
+                "Der Verkauf eines Unternehmens, oder die Aufnahme eines strategischen Partners, gehört zu den "
                 "wichtigsten Entscheidungen eines Eigentümers. Wir arbeiten vertraulich mit Unternehmern und "
                 "Familienunternehmen, damit der richtige Partner gefunden wird, der richtige Prozess geführt wird "
                 "und das richtige Ergebnis erzielt wird."
@@ -189,11 +189,11 @@ SERVICES = {
             "steps": [
                 (
                     "Strategische Bestandsaufnahme",
-                    "Wir beginnen damit, Sie zu verstehen: Ihr Unternehmen, Ihren Zeitplan, Ihre Motivation und wie «das nächste Kapitel» für Sie und Ihre Familie wirklich aussieht. Anschliessend bewerten wir die Optionen — Vollverkauf, Teilverkauf, Kapitalaufnahme, Rekapitalisierung — und empfehlen den Weg, der Ihren Zielen am besten dient.",
+                    "Wir beginnen damit, Sie zu verstehen: Ihr Unternehmen, Ihren Zeitplan, Ihre Motivation und wie «das nächste Kapitel» für Sie und Ihre Familie wirklich aussieht. Anschliessend bewerten wir die Optionen, Vollverkauf, Teilverkauf, Kapitalaufnahme, Rekapitalisierung, und empfehlen den Weg, der Ihren Zielen am besten dient.",
                 ),
                 (
                     "Käuferuniversum",
-                    "Wir erstellen eine kuratierte Landkarte der passendsten Erwerber — strategisch, finanziell und hybrid — und priorisieren diejenigen, die am besten zu Ihrer Vision für das Unternehmen passen. Qualität des Fits steht immer vor Quantität der Namen.",
+                    "Wir erstellen eine kuratierte Landkarte der passendsten Erwerber, strategisch, finanziell und hybrid, und priorisieren diejenigen, die am besten zu Ihrer Vision für das Unternehmen passen. Qualität des Fits steht immer vor Quantität der Namen.",
                 ),
                 (
                     "Materialerstellung",
@@ -201,29 +201,29 @@ SERVICES = {
                 ),
                 (
                     "Due Diligence & Verhandlung",
-                    "Wir stehen Ihnen in der intensivsten Phase des Prozesses zur Seite — verwalten den Data Room, koordinieren Käufer-Q&A, führen Verhandlungen und schützen Ihre Interessen bis zur Unterzeichnung und zum Closing.",
+                    "Wir stehen Ihnen in der intensivsten Phase des Prozesses zur Seite, verwalten den Data Room, koordinieren Käufer-Q&A, führen Verhandlungen und schützen Ihre Interessen bis zur Unterzeichnung und zum Closing.",
                 ),
             ],
         },
         "it": {
-            "title": "Sell-Side Advisory — Finstant Advisory",
-            "description": "Consulenza sell-side M&A discreta per fondatori e aziende familiari — dalla valutazione strategica alla chiusura.",
+            "title": "Sell-Side Advisory · Finstant Advisory",
+            "description": "Consulenza sell-side M&A discreta per fondatori e aziende familiari, dalla valutazione strategica alla chiusura.",
             "label": "Servizi",
             "heading": "Sell-Side Advisory",
             "subtitle": "Quando i fondatori sono pronti per ciò che viene dopo.",
             "intro": (
-                "Vendere un'azienda — o accogliere un partner strategico — è una delle decisioni più importanti "
+                "Vendere un'azienda, o accogliere un partner strategico, è una delle decisioni più importanti "
                 "che un titolare possa prendere. Lavoriamo in privato con imprenditori e aziende familiari per "
                 "garantire il partner giusto, il processo giusto e l'esito giusto."
             ),
             "steps": [
                 (
                     "Valutazione strategica",
-                    "Partiamo dalla comprensione di voi: la vostra azienda, i tempi, le motivazioni e come appare davvero «il prossimo capitolo» per voi e la vostra famiglia. Da lì valutiamo le opzioni — vendita totale, parziale, raccolta di capitale, recapitalizzazione — e raccomandiamo il percorso che meglio serve i vostri obiettivi.",
+                    "Partiamo dalla comprensione di voi: la vostra azienda, i tempi, le motivazioni e come appare davvero «il prossimo capitolo» per voi e la vostra famiglia. Da lì valutiamo le opzioni, vendita totale, parziale, raccolta di capitale, recapitalizzazione, e raccomandiamo il percorso che meglio serve i vostri obiettivi.",
                 ),
                 (
                     "Mappatura dell'universo acquirenti",
-                    "Costruiamo una mappa curata degli acquirenti più adatti — strategici, finanziari e ibridi — e diamo priorità a chi è più allineato alla vostra visione per l'azienda. La qualità dell'affinità viene sempre prima della quantità di nomi.",
+                    "Costruiamo una mappa curata degli acquirenti più adatti, strategici, finanziari e ibridi, e diamo priorità a chi è più allineato alla vostra visione per l'azienda. La qualità dell'affinità viene sempre prima della quantità di nomi.",
                 ),
                 (
                     "Preparazione dei materiali",
@@ -231,7 +231,7 @@ SERVICES = {
                 ),
                 (
                     "Due diligence e negoziazione",
-                    "Vi affianchiamo nella fase più intensa del processo — gestendo la data room, coordinando le Q&A degli acquirenti, guidando le negoziazioni e proteggendo i vostri interessi fino alla firma e alla chiusura.",
+                    "Vi affianchiamo nella fase più intensa del processo, gestendo la data room, coordinando le Q&A degli acquirenti, guidando le negoziazioni e proteggendo i vostri interessi fino alla firma e alla chiusura.",
                 ),
             ],
         },
@@ -399,7 +399,7 @@ def build_steps_html(steps: list[tuple[str, str]]) -> str:
         num = f"{i:02d}"
         items.append(
             f"""      <li class="service-step reveal">
-        <h3 class="service-step-title"><span class="service-step-num">{num} —</span> {title}</h3>
+        <h3 class="service-step-title"><span class="service-step-num">{num} ,</span> {title}</h3>
         <p class="service-step-body">{body}</p>
       </li>"""
         )
