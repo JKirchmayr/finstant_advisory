@@ -55,7 +55,7 @@ FOOTER_COPY = {
 }
 
 LINKEDIN = "https://www.linkedin.com/company/finstantadvisory"
-ASSETS = """  <link rel="stylesheet" href="/site-footer.css?v=7" />
+ASSETS = """  <link rel="stylesheet" href="/site-footer.css?v=8" />
 """
 SCRIPT = """  <script src="/cookie-consent.js" defer></script>
   <script src="/site-nav.js" defer></script>
@@ -68,13 +68,19 @@ BOOKING_LABEL = {
     "en": "Book a meeting",
     "it": "Fissa un appuntamento",
 }
+BOOKING_LABEL_SHORT = {
+    "de": "Termin",
+    "en": "Book",
+    "it": "Prenota",
+}
 
 
 def nav_book(lang: str) -> str:
     label = BOOKING_LABEL.get(lang, BOOKING_LABEL["en"])
+    short = BOOKING_LABEL_SHORT.get(lang, BOOKING_LABEL_SHORT["en"])
     return (
         f'<a class="nav-book" href="{BOOKING_URL}" target="_blank" '
-        f'rel="noopener noreferrer">{label}</a>'
+        f'rel="noopener noreferrer" data-short="{short}">{label}</a>'
     )
 
 REFS_NAV = {
